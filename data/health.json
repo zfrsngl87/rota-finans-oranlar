@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:21:52.911Z",
+ "generated_at": "2026-11-29T05:41:26.280Z",
  "banks": {
   "akbank": {
    "status": "ok",
@@ -51,7 +51,7 @@
   "sekerbank": {
    "status": "ok",
    "offers": 14,
-   "seconds": 756,
+   "seconds": 733,
    "attempt": 1,
    "evidence": {
     "terms": "3..120 (118)",
