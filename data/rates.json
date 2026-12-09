@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T16:06:18.084Z",
+ "generated_at": "2026-12-09T18:19:01.414Z",
  "offers": [
   {
    "bank_id": "akbank",
@@ -18,7 +18,7 @@
    "participation_bank": false,
    "conditions_text": "Hayat sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -38,7 +38,7 @@
    "participation_bank": false,
    "conditions_text": "Hayat sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -58,7 +58,7 @@
    "participation_bank": false,
    "conditions_text": "Hayat sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -78,7 +78,7 @@
    "participation_bank": false,
    "conditions_text": "Hayat sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -98,7 +98,7 @@
    "participation_bank": false,
    "conditions_text": "Hayat sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -118,7 +118,7 @@
    "participation_bank": false,
    "conditions_text": "Hayat sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -138,7 +138,27 @@
    "participation_bank": false,
    "conditions_text": "Hayat sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
+   "published_at": null,
+   "verification_status": "verified"
+  },
+  {
+   "bank_id": "akbank",
+   "bank_name": "Akbank",
+   "product": "konut_kredisi",
+   "rate_monthly_pct": "3.55",
+   "rate_type": "campaign",
+   "term_min": 1,
+   "term_max": 12,
+   "amount_min": "500000",
+   "amount_max": "5000000",
+   "insurance_required": false,
+   "cross_sell_required": false,
+   "first_home_only": false,
+   "participation_bank": false,
+   "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
+   "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -148,8 +168,8 @@
    "product": "konut_kredisi",
    "rate_monthly_pct": "3.45",
    "rate_type": "campaign",
-   "term_min": 1,
-   "term_max": 24,
+   "term_min": 13,
+   "term_max": 48,
    "amount_min": "500000",
    "amount_max": "5000000",
    "insurance_required": false,
@@ -158,7 +178,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -168,27 +188,7 @@
    "product": "konut_kredisi",
    "rate_monthly_pct": "3.40",
    "rate_type": "campaign",
-   "term_min": 25,
-   "term_max": 60,
-   "amount_min": "500000",
-   "amount_max": "5000000",
-   "insurance_required": false,
-   "cross_sell_required": false,
-   "first_home_only": false,
-   "participation_bank": false,
-   "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
-   "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
-   "published_at": null,
-   "verification_status": "verified"
-  },
-  {
-   "bank_id": "akbank",
-   "bank_name": "Akbank",
-   "product": "konut_kredisi",
-   "rate_monthly_pct": "3.35",
-   "rate_type": "campaign",
-   "term_min": 61,
+   "term_min": 49,
    "term_max": 72,
    "amount_min": "500000",
    "amount_max": "5000000",
@@ -198,7 +198,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -206,7 +206,7 @@
    "bank_id": "akbank",
    "bank_name": "Akbank",
    "product": "konut_kredisi",
-   "rate_monthly_pct": "3.30",
+   "rate_monthly_pct": "3.35",
    "rate_type": "campaign",
    "term_min": 73,
    "term_max": 84,
@@ -218,7 +218,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -226,7 +226,7 @@
    "bank_id": "akbank",
    "bank_name": "Akbank",
    "product": "konut_kredisi",
-   "rate_monthly_pct": "3.25",
+   "rate_monthly_pct": "3.30",
    "rate_type": "campaign",
    "term_min": 85,
    "term_max": 96,
@@ -238,7 +238,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -246,7 +246,7 @@
    "bank_id": "akbank",
    "bank_name": "Akbank",
    "product": "konut_kredisi",
-   "rate_monthly_pct": "3.20",
+   "rate_monthly_pct": "3.25",
    "rate_type": "campaign",
    "term_min": 97,
    "term_max": 108,
@@ -258,7 +258,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -266,7 +266,7 @@
    "bank_id": "akbank",
    "bank_name": "Akbank",
    "product": "konut_kredisi",
-   "rate_monthly_pct": "3.15",
+   "rate_monthly_pct": "3.20",
    "rate_type": "campaign",
    "term_min": 109,
    "term_max": 120,
@@ -278,7 +278,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.akbank.com/basvuru/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:30:53.667Z",
+   "retrieved_at": "2026-12-09T17:56:07.939Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -298,7 +298,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -318,7 +318,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -338,7 +338,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -358,7 +358,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -378,7 +378,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -398,7 +398,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -418,7 +418,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortalı oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -438,7 +438,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -458,7 +458,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -478,7 +478,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -498,7 +498,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -518,7 +518,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -538,7 +538,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   },
@@ -558,7 +558,7 @@
    "participation_bank": false,
    "conditions_text": "Sigortasız oran (banka hesaplama aracı)",
    "source_url": "https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi",
-   "retrieved_at": "2026-12-08T15:53:56.334Z",
+   "retrieved_at": "2026-12-09T18:06:34.687Z",
    "published_at": null,
    "verification_status": "verified"
   }
