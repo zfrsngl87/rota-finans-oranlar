@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T18:19:01.414Z",
+ "generated_at": "2026-12-10T20:07:13.509Z",
  "banks": {
   "akbank": {
    "status": "ok",
    "offers": 14,
-   "seconds": 470,
+   "seconds": 472,
    "attempt": 1,
    "evidence": {
     "E": {
@@ -12,38 +12,38 @@
      "groups": [
       {
        "termMin": 1,
-       "termMax": 24,
+       "termMax": 12,
+       "rate": "3.45"
+      },
+      {
+       "termMin": 13,
+       "termMax": 48,
        "rate": "3.35"
       },
       {
-       "termMin": 25,
-       "termMax": 60,
-       "rate": "3.30"
-      },
-      {
-       "termMin": 61,
+       "termMin": 49,
        "termMax": 72,
-       "rate": "3.25"
+       "rate": "3.30"
       },
       {
        "termMin": 73,
        "termMax": 84,
-       "rate": "3.20"
+       "rate": "3.25"
       },
       {
        "termMin": 85,
        "termMax": 96,
-       "rate": "3.15"
+       "rate": "3.20"
       },
       {
        "termMin": 97,
        "termMax": 108,
-       "rate": "3.10"
+       "rate": "3.15"
       },
       {
        "termMin": 109,
        "termMax": 120,
-       "rate": "3.05"
+       "rate": "3.10"
       }
      ],
      "amount_500000": "same",
@@ -101,7 +101,7 @@
   "sekerbank": {
    "status": "ok",
    "offers": 14,
-   "seconds": 753,
+   "seconds": 787,
    "attempt": 1,
    "evidence": {
     "terms": "3..120 (118)",
