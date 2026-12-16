@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T21:11:50.366Z",
+ "generated_at": "2026-12-16T00:36:48.800Z",
  "banks": {
   "akbank": {
    "status": "ok",
-   "offers": 14,
-   "seconds": 476,
+   "offers": 15,
+   "seconds": 469,
    "attempt": 1,
    "evidence": {
     "E": {
@@ -54,6 +54,11 @@
      "groups": [
       {
        "termMin": 1,
+       "termMax": 1,
+       "rate": "3.20"
+      },
+      {
+       "termMin": 2,
        "termMax": 12,
        "rate": "3.55"
       },
@@ -88,8 +93,80 @@
        "rate": "3.20"
       }
      ],
-     "amount_500000": "same",
-     "amount_5000000": "same"
+     "amount_500000": [
+      {
+       "termMin": 1,
+       "termMax": 12,
+       "rate": "3.55"
+      },
+      {
+       "termMin": 13,
+       "termMax": 48,
+       "rate": "3.45"
+      },
+      {
+       "termMin": 49,
+       "termMax": 72,
+       "rate": "3.40"
+      },
+      {
+       "termMin": 73,
+       "termMax": 84,
+       "rate": "3.35"
+      },
+      {
+       "termMin": 85,
+       "termMax": 96,
+       "rate": "3.30"
+      },
+      {
+       "termMin": 97,
+       "termMax": 108,
+       "rate": "3.25"
+      },
+      {
+       "termMin": 109,
+       "termMax": 120,
+       "rate": "3.20"
+      }
+     ],
+     "amount_5000000": [
+      {
+       "termMin": 1,
+       "termMax": 12,
+       "rate": "3.55"
+      },
+      {
+       "termMin": 13,
+       "termMax": 48,
+       "rate": "3.45"
+      },
+      {
+       "termMin": 49,
+       "termMax": 72,
+       "rate": "3.40"
+      },
+      {
+       "termMin": 73,
+       "termMax": 84,
+       "rate": "3.35"
+      },
+      {
+       "termMin": 85,
+       "termMax": 96,
+       "rate": "3.30"
+      },
+      {
+       "termMin": 97,
+       "termMax": 108,
+       "rate": "3.25"
+      },
+      {
+       "termMin": 109,
+       "termMax": 120,
+       "rate": "3.20"
+      }
+     ]
     }
    }
   },
@@ -100,7 +177,7 @@
   },
   "sekerbank": {
    "status": "failed",
-   "error": "calculator did not settle for {\"term\":97,\"amount\":2000000,\"ins\":\"E\"}",
+   "error": "locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('#kType-select') to be visible\n",
    "carried_over": 14
   },
   "anadolubank": {
