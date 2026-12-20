@@ -1,97 +1,10 @@
 {
- "generated_at": "2026-12-19T18:41:19.463Z",
+ "generated_at": "2026-12-20T10:16:17.524Z",
  "banks": {
   "akbank": {
-   "status": "ok",
-   "offers": 14,
-   "seconds": 467,
-   "attempt": 1,
-   "evidence": {
-    "E": {
-     "sweepAmount": 2000000,
-     "groups": [
-      {
-       "termMin": 1,
-       "termMax": 12,
-       "rate": "3.45"
-      },
-      {
-       "termMin": 13,
-       "termMax": 48,
-       "rate": "3.35"
-      },
-      {
-       "termMin": 49,
-       "termMax": 72,
-       "rate": "3.30"
-      },
-      {
-       "termMin": 73,
-       "termMax": 84,
-       "rate": "3.25"
-      },
-      {
-       "termMin": 85,
-       "termMax": 96,
-       "rate": "3.20"
-      },
-      {
-       "termMin": 97,
-       "termMax": 108,
-       "rate": "3.15"
-      },
-      {
-       "termMin": 109,
-       "termMax": 120,
-       "rate": "3.10"
-      }
-     ],
-     "amount_500000": "same",
-     "amount_5000000": "same"
-    },
-    "H": {
-     "sweepAmount": 2000000,
-     "groups": [
-      {
-       "termMin": 1,
-       "termMax": 12,
-       "rate": "3.55"
-      },
-      {
-       "termMin": 13,
-       "termMax": 48,
-       "rate": "3.45"
-      },
-      {
-       "termMin": 49,
-       "termMax": 72,
-       "rate": "3.40"
-      },
-      {
-       "termMin": 73,
-       "termMax": 84,
-       "rate": "3.35"
-      },
-      {
-       "termMin": 85,
-       "termMax": 96,
-       "rate": "3.30"
-      },
-      {
-       "termMin": 97,
-       "termMax": 108,
-       "rate": "3.25"
-      },
-      {
-       "termMin": 109,
-       "termMax": 120,
-       "rate": "3.20"
-      }
-     ],
-     "amount_500000": "same",
-     "amount_5000000": "same"
-    }
-   }
+   "status": "failed",
+   "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.akbank.com/basvuru/konut-kredisi\", waiting until \"networkidle\"\n",
+   "carried_over": 14
   },
   "teb": {
    "status": "failed",
@@ -100,7 +13,7 @@
   },
   "sekerbank": {
    "status": "failed",
-   "error": "locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('#kType-select') to be visible\n",
+   "error": "page.goto: net::ERR_TIMED_OUT at https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi\nCall log:\n  - navigating to \"https://www.sekerbank.com.tr/bireysel/bireysel-krediler/konut-kredisi\", waiting until \"domcontentloaded\"\n",
    "carried_over": 14
   },
   "anadolubank": {
