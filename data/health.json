@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T00:02:09.673Z",
+ "generated_at": "2026-12-29T12:46:31.772Z",
  "banks": {
   "akbank": {
    "status": "ok",
    "offers": 14,
-   "seconds": 475,
+   "seconds": 473,
    "attempt": 1,
    "evidence": {
     "E": {
